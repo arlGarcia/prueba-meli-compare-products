@@ -1,0 +1,101 @@
+[
+  {
+    "id": "p1",
+    "name": "Dell XPS 15",
+    "description": "High-performance laptop with a stunning 15.6\" OLED display, designed for creative professionals.",
+    "price": 1899.99,
+    "imageUrl": "https://example.com/images/dell-xps-15.jpg",
+    "rating": 4.7,
+    "category": "Laptop",
+    "specifications": [
+      { "label": "Processor",     "value": "Intel Core i9-13900H",  "unit": null,    "isComparable": true  },
+      { "label": "RAM",           "value": 32,                       "unit": "GB",    "isComparable": true  },
+      { "label": "Storage",       "value": 1024,                     "unit": "GB",    "isComparable": true  },
+      { "label": "Display",       "value": "15.6\" OLED 3.5K",       "unit": null,    "isComparable": true  },
+      { "label": "Size",          "value": "34.4 x 23.0 x 1.8",      "unit": "cm",    "isComparable": true  },
+      { "label": "Battery Life",  "value": 13,                       "unit": "hours", "isComparable": true  },
+      { "label": "Weight",        "value": 1.86,                     "unit": "kg",    "isComparable": true  },
+      { "label": "Color",         "value": "Platinum Silver",        "unit": null,    "isComparable": false }
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Sony WH-1000XM5",
+    "description": "Industry-leading noise-canceling wireless headphones with 30-hour battery and premium audio.",
+    "price": 349.99,
+    "imageUrl": "https://example.com/images/sony-xm5.jpg",
+    "rating": 4.8,
+    "category": "Headphones",
+    "specifications": [
+      { "label": "Driver Size",       "value": 30,              "unit": "mm",  "isComparable": true  },
+      { "label": "Size",              "value": "19.0 x 17.0 x 8.0", "unit": "cm", "isComparable": true },
+      { "label": "Battery Life",      "value": 30,              "unit": "hours","isComparable": true  },
+      { "label": "Noise Canceling",   "value": "Adaptive ANC",  "unit": null,  "isComparable": true  },
+      { "label": "Weight",            "value": 0.25,            "unit": "kg",  "isComparable": true  },
+      { "label": "Connectivity",      "value": "Bluetooth 5.2", "unit": null,  "isComparable": true  },
+      { "label": "Color",             "value": "Midnight Black", "unit": null,  "isComparable": false }
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "Apple Watch Series 9",
+    "description": "The most capable Apple Watch ever, featuring the new double-tap gesture and S9 chip.",
+    "price": 399.00,
+    "imageUrl": "https://example.com/images/apple-watch-s9.jpg",
+    "rating": 4.6,
+    "category": "Smartwatch",
+    "specifications": [
+      { "label": "Processor",         "value": "Apple S9 SiP",          "unit": null,    "isComparable": true  },
+      { "label": "Display",           "value": "45mm Always-On Retina",  "unit": null,    "isComparable": true  },
+      { "label": "Size",              "value": "4.5 x 3.8 x 1.07",       "unit": "cm",    "isComparable": true  },
+      { "label": "Storage",           "value": 64,                       "unit": "GB",    "isComparable": true  },
+      { "label": "Battery Life",      "value": 18,                       "unit": "hours", "isComparable": true  },
+      { "label": "Water Resistance",  "value": "WR50",                   "unit": null,    "isComparable": true  },
+      { "label": "Weight",            "value": 0.039,                    "unit": "kg",    "isComparable": true  }
+    ]
+  },
+  {
+    "id": "p4",
+    "name": "iPhone 15 Pro",
+    "description": "Apple's flagship smartphone with a titanium frame, A17 Pro chip, and ProRes video recording.",
+    "price": 999.00,
+    "imageUrl": "https://example.com/images/iphone-15-pro.jpg",
+    "rating": 4.8,
+    "category": "Smartphone",
+    "specifications": [
+      { "label": "Brand",             "value": "Apple",                    "unit": null,  "isComparable": true  },
+      { "label": "Processor",         "value": "Apple A17 Pro",            "unit": null,  "isComparable": true  },
+      { "label": "RAM",               "value": 8,                          "unit": "GB",  "isComparable": true  },
+      { "label": "Storage",           "value": 256,                        "unit": "GB",  "isComparable": true  },
+      { "label": "Battery Capacity",  "value": 3274,                       "unit": "mAh", "isComparable": true  },
+      { "label": "Camera",            "value": "48 MP Triple Camera",      "unit": null,  "isComparable": true  },
+      { "label": "Display",           "value": "6.1\" Super Retina XDR",   "unit": null,  "isComparable": true  },
+      { "label": "Size",              "value": "14.6 x 7.0 x 0.8",          "unit": "cm",  "isComparable": true  },
+      { "label": "Operating System",  "value": "iOS 17",                   "unit": null,  "isComparable": true  },
+      { "label": "Weight",            "value": 0.187,                      "unit": "kg",  "isComparable": true  },
+      { "label": "Color",             "value": "Natural Titanium",         "unit": null,  "isComparable": false }
+    ]
+  },
+  {
+    "id": "p5",
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Samsung's ultimate flagship with a built-in S Pen, 200 MP camera, and Galaxy AI features.",
+    "price": 1299.99,
+    "imageUrl": "https://example.com/images/samsung-s24-ultra.jpg",
+    "rating": 4.7,
+    "category": "Smartphone",
+    "specifications": [
+      { "label": "Brand",             "value": "Samsung",                  "unit": null,  "isComparable": true  },
+      { "label": "Processor",         "value": "Snapdragon 8 Gen 3",       "unit": null,  "isComparable": true  },
+      { "label": "RAM",               "value": 12,                         "unit": "GB",  "isComparable": true  },
+      { "label": "Storage",           "value": 256,                        "unit": "GB",  "isComparable": true  },
+      { "label": "Battery Capacity",  "value": 5000,                       "unit": "mAh", "isComparable": true  },
+      { "label": "Camera",            "value": "200 MP Quad Camera",       "unit": null,  "isComparable": true  },
+      { "label": "Display",           "value": "6.8\" QHD+ AMOLED",        "unit": null,  "isComparable": true  },
+      { "label": "Size",              "value": "16.2 x 7.9 x 0.86",         "unit": "cm",  "isComparable": true  },
+      { "label": "Operating System",  "value": "Android 14",               "unit": null,  "isComparable": true  },
+      { "label": "Weight",            "value": 0.232,                      "unit": "kg",  "isComparable": true  },
+      { "label": "Color",             "value": "Titanium Black",           "unit": null,  "isComparable": false }
+    ]
+  }
+]
